@@ -1,5 +1,11 @@
 # MacVM Testbed
 
+> **Legacy source archive:** Canonical development moved to
+> [`machine-control/platforms/macos`](https://github.com/kzahel/machine-control/tree/main/platforms/macos).
+> This history was imported by `machine-control` commit `6adf89d`; do not make
+> implementation changes here. This repository may later become a generated
+> focused distribution.
+
 Agent-friendly bootstrap, management, screenshots, input injection, and
 accessibility-tree automation for macOS virtual machines.
 

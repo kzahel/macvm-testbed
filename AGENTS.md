@@ -1,5 +1,8 @@
 # MacVM Testbed Agent Guide
 
+This repository is legacy and read-only. Make implementation changes in
+`machine-control/platforms/macos`; this checkout retains original history.
+
 This repository starts, diagnoses, and controls a macOS VM. The supported
 configuration is currently a macOS guest in Tart on an Apple-silicon Mac.
 
